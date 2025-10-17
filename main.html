@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="content.html" class="active">главная
+        </a>
+        <a href="doctype.html" class="active">войти
+        </a>
+        <a href="main.html" class="active">Корзина
+        </a>
+    </nav>
+
+
+
+    <main>
+        <div class="cart-empty">
+            <img src="https://img.icons8.com/ios-filled/100/000000/shopping-cart.png" alt="cart" />
+            <h2>В корзине пока пусто</h2>
+            <p>Загляните на главную — собрали там товары, которые могут вам понравиться</p>
+            <button class="btn-main" onclick="goToMain()">Перейти на главную</button>
+        </div>
+
+        <!-- Добавляем блоки для вывода результатов JS -->
+        <p id="map"></p>
+        <p id="filter"></p>
+        <p id="reduce"></p>
+        <p id="find"></p>
+    </main>
+
+
+
+
+    <script src="script.js">
+    </script>
+</body>
+
+</html>

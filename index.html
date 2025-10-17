@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wildberries Клон</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+        
+        header {
+            background-color: #974bd5;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 10px 20px;
+            justify-content: space-between;
+        }
+        
+        header .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+        
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+        
+        .search-bar {
+            display: flex;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .search-bar input {
+            width: 60%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        
+        .banners {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 20px;
+        }
+        
+        .banner {
+            background: #eee;
+            border-radius: 12px;
+            padding: 20px;
+            flex: 1 1 300px;
+            min-height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 12px;
+            padding: 10px;
+            width: 200px;
+            text-align: center;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .product-card img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        
+        .product-card h4 {
+            margin: 10px 0 5px 0;
+            font-size: 16px;
+        }
+        
+        .product-card p {
+            margin: 0;
+            color: #8b2bdc;
+            font-weight: bold;
+        }
+        
+        .burger {
+            position: relative;
+            width: 40px;
+            height: 30px;
+            background: transparent;
+            cursor: pointer;
+            display: block;
+        }
+        
+        .burger input {
+            display: none;
+        }
+        
+        .burger span {
+            display: block;
+            position: absolute;
+            height: 4px;
+            width: 100%;
+            background: black;
+            border-radius: 9px;
+            opacity: 1;
+            left: 0;
+            transform: rotate(0deg);
+            transition: .25s ease-in-out;
+        }
+        
+        .burger span:nth-of-type(1) {
+            top: 0px;
+            transform-origin: left center;
+        }
+        
+        .burger span:nth-of-type(2) {
+            top: 50%;
+            transform: translateY(-50%);
+            transform-origin: left center;
+        }
+        
+        .burger span:nth-of-type(3) {
+            top: 100%;
+            transform-origin: left center;
+            transform: translateY(-50%);
+        }
+        
+        .burger input:checked~span:nth-of-type(1) {
+            top: 0;
+            left: 5px;
+            transform: rotate(405deg);
+        }
+        
+        .burger input:checked~span:nth-of-type(2) {
+            width: 0%;
+            opacity: 0;
+        }
+        
+        .burger input:checked~span:nth-of-type(3) {
+            top: 28px;
+            left: 5px;
+            transform: rotate(-405deg);
+        }
+    </style>
+
+</head>
+
+<body>
+
+
+    <header>
+        <div class="logo">wildberries</div>
+        <nav>
+            <a href="content.html" class="active">главная
+        </a>
+            <a href="doctype.html" class="active">войти
+        </a>
+            <a href="main.html" class="active">Корзина
+        </a>
+        </nav>
+
+        <label for="burger" class="burger">
+  <input id="burger" type="checkbox">
+  <span></span>
+  <span></span>
+  <span></span>
+</label>
+    </header>
+
+
+
+
+    <div class="search-bar">
+        <input type="text" placeholder="Найти на Wildberries">
+    </div>
+
+    <div class="banners">
+        <div class="banner" style="background-color:#d5f0c5;">Качественные локальные бренды</div>
+        <div class="banner" style="background-color:#f3c1ff;">Уют и скидки</div>
+        <div class="banner" style="background-color:#ffe4b2;">Товары с местного склада</div>
+    </div>
+
+    <div class="products">
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=cf39445107280cebb0f5ba140b96687fab52269f-12569871-images-thumbs&n=13" alt="Худи">
+            <h4>Худи</h4>
+            <p>5000 ₽</p>
+        </div>
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=5f1877094bb9e87dac42fdf13a881f23e91edca9cd043c4d-5568023-images-thumbs&n=13" alt="Кроссовки">
+            <h4>Кроссовки</h4>
+            <p>3500 ₽</p>
+        </div>
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=2782ced309c0dec9a1олдж3b5f6de5de5a5bfd70730d-3592543-images-thumbs&n=13" alt="Сумка">
+            <h4>Сумка</h4>
+            <p>2500 ₽</p>
+        </div>
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=1110ee226d94279a56559eb38b2ed60b22634c96-10102345-images-thumbs&n=13" alt="Парфюм">
+            <h4>Парфюм</h4>
+            <p>1500 ₽</p>
+        </div>
+    </div>
+
+    <div class="products">
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=cf39445107280cebb0f5ba140b96687fab52269f-12569871-images-thumbs&n=13" alt="Худи">
+            <h4>Худи</h4>
+            <p>5000 ₽</p>
+        </div>
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=5f1877094bb9e87dac42fdf13a881f23e91edca9cd043c4d-5568023-images-thumbs&n=13" alt="Кроссовки">
+            <h4>Кроссовки</h4>
+            <p>3500 ₽</p>
+        </div>
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=2782ced309c0dec9a13b5f6de5de5a5bfd70730d-3592543-images-thumbs&n=13" alt="Сумка">
+            <h4>Сумка</h4>
+            <p>2500 ₽</p>
+        </div>
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=1110ee226d94279a56559eb38b2ed60b22634c96-10102345-images-thumbs&n=13" alt="Парфюм">
+            <h4>Парфюм</h4>
+            <p>1500 ₽</p>
+        </div>
+    </div>
+
+    <div class="products">
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=cf39445107280cebb0f5ba140b96687fab52269f-12569871-images-thumbs&n=13" alt="Худи">
+            <h4>Худи</h4>
+            <p>5000 ₽</p>
+        </div>
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=5f1877094bb9e87dac42fdf13a881f23e91edca9cd043c4d-5568023-images-thumbs&n=13" alt="Кроссовки">
+            <h4>Кроссовки</h4>
+            <p>3500 ₽</p>
+        </div>
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=2782ced309c0dec9a13b5f6de5de5a5bfd70730d-3592543-images-thumbs&n=13" alt="Сумка">
+            <h4>Сумка</h4>
+            <p>2500 ₽</p>
+        </div>
+        <div class="product-card">
+            <img src="https://avatars.mds.yandex.net/i?id=1110ee226d94279a56559eb38b2ed60b22634c96-10102345-images-thumbs&n=13" alt="Парфюм">
+            <h4>Парфюм</h4>
+            <p>1500 ₽</p>
+        </div>
+    </div>
+</body>
+
+</html>
